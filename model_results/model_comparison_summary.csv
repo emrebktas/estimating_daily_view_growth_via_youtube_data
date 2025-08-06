@@ -1,0 +1,4 @@
+Model,Test MAE,Test RMSE,Test MSE,Test R²,Test MAPE (%),Test SMAPE (%),Training Time (s),Inference Time (s)
+Transformer,207034.4375,499842.3764,nan,0.6617,74.85,54.51,nan,nan
+Informer,167874.5312,443026.0846,nan,0.7342,49.78,43.19,nan,nan
+Reformer,187565.6406,490238.6298,240333914112.0000,0.6745,50.08,57.73,8.7,0.3506
